@@ -2,47 +2,47 @@
 <html lang="hu">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Gabriella & Richárd – Save the Date</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden;perspective:1500px;padding:20px}
-.hint{margin-top:26px;font-family:'Montserrat',sans-serif;font-size:.74rem;letter-spacing:2.5px;text-transform:uppercase;color:#3d4d40;animation:pulse 2s infinite;transition:opacity .4s}
+.hint{margin-top:26px;font-family:'Montserrat',sans-serif;font-size:.74rem;letter-spacing:2.5px;text-transform:uppercase;color:#3d4d40;animation:pulse 2s infinite;transition:opacity .4s;text-align:center}
 @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
 .env{position:relative;width:340px;height:230px;cursor:pointer;transition:transform .4s}
 .env:hover:not(.open){transform:translateY(-5px)}
 .env-back{position:absolute;inset:0;background:linear-gradient(145deg,#435447,#2d3b31);border-radius:4px;box-shadow:0 22px 45px rgba(22,30,24,.35);z-index:1}
 .env-liner{position:absolute;inset:7px;background:#f8f5ed;border-radius:2px}
-.sheet{position:absolute;left:15px;bottom:10px;width:310px;height:210px;background:#fcfaf5;border-radius:3px;box-shadow:0 6px 20px rgba(0,0,0,.14);border:1px solid #dcd5c5;padding:20px 16px;text-align:center;overflow:hidden;z-index:2}
+.sheet{position:absolute;left:15px;bottom:10px;width:310px;height:210px;background:#faf7f0;border-radius:3px;box-shadow:0 6px 20px rgba(0,0,0,.14);border:1px solid #dcd5c5;padding:20px 16px;text-align:center;overflow:hidden;z-index:2}
 .sheet::after{content:'';position:absolute;inset:7px;border:1px solid rgba(154,166,156,.45);pointer-events:none;z-index:2}
 .inner{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
 .s1 .inner{justify-content:center;gap:16px}
-.olive{position:absolute;width:140px;height:140px;pointer-events:none;z-index:1;opacity:.88}
+.s2 .inner{justify-content:flex-start;gap:17px;padding-top:44px}
+.olive{position:absolute;width:190px;height:190px;pointer-events:none;z-index:1;opacity:.88}
 .tr{top:-2px;right:-2px}
 .bl{bottom:-2px;left:-2px;transform:rotate(180deg)}
 .script{font-family:'Alex Brush','Edwardian Script ITC','Snell Roundhand','Times New Roman',cursive;font-weight:400}
 .p1-title{font-size:1.95rem;color:#232b25;line-height:1.15}
 .p1-div{width:45px;height:1px;background:#9aa69c;margin:8px auto 0}
 .p1-text{font-style:italic;font-size:1.02rem;line-height:1.55;color:#3d493f;padding:0 10px}
-.p1-bold{font-family:'Cinzel',serif;font-style:normal;font-size:.8rem;letter-spacing:2px;color:#2c362e;font-weight:600;margin:10px 0;display:block}
-.mono{width:46px;height:46px;border:1px solid #798a7b;border-radius:50%;display:flex;justify-content:center;align-items:center;font-family:'Cinzel',serif;font-size:.82rem;color:#3f4d41;margin:0 auto;background:rgba(252,250,245,.85)}
-.sub{font-family:'Cinzel',serif;font-size:.54rem;letter-spacing:2.5px;color:#5b695d;text-transform:uppercase;margin-top:4px}
+.p1-bold{font-family:'Cinzel',serif;font-style:normal;font-weight:700;font-size:.84rem;letter-spacing:3px;text-transform:uppercase;color:#3d4d40;margin:12px 0;display:block}
+.sub{font-family:'Cinzel',serif;font-size:.82rem;letter-spacing:3.5px;color:#4a594c;font-weight:600;text-transform:uppercase}
+.sub-div{width:40px;height:1px;background:#9aa69c;margin:7px auto 0}
 .names .n{font-size:1.85rem;line-height:1.15;color:#232b25}
-.names .amp{font-style:italic;font-size:1rem;color:#6c7b6e;line-height:.85}
-.d-row{display:flex;align-items:center;justify-content:center;gap:10px;color:#364038}
-.d-side{border-top:1px solid #9aa69c;border-bottom:1px solid #9aa69c;padding:3px 6px;font-family:'Cinzel',serif;font-size:.52rem;letter-spacing:1.4px;min-width:72px;text-transform:uppercase}
-.d-m{font-family:'Cinzel',serif;font-size:.54rem;letter-spacing:2px;display:block}
-.d-d{font-size:1.95rem;font-weight:600;line-height:.95;display:block}
-.d-y{font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:2px;display:block;margin-top:2px}
-.v-name{font-family:'Cinzel',serif;font-size:.72rem;font-weight:600;letter-spacing:1.8px;color:#2c352e}
-.v-city{font-family:'Cinzel',serif;font-size:.52rem;letter-spacing:2px;color:#637065;margin-top:2px}
-.note{font-style:italic;font-size:.75rem;color:#5b695d;margin-top:4px}
+.names .amp{font-style:italic;font-size:1rem;color:#6c7b6e;line-height:.85;margin:4px 0}
+.d-row{display:flex;align-items:center;justify-content:center;gap:12px;color:#364038}
+.d-side{border-top:1px solid #9aa69c;border-bottom:1px solid #9aa69c;padding:4px 7px;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:1.4px;min-width:72px;text-transform:uppercase}
+.d-m{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:2px;display:block}
+.d-d{font-size:2.35rem;font-weight:600;line-height:.95;display:block}
+.d-y{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:2px;display:block;margin-top:2px}
+.v-name{font-family:'Cinzel',serif;font-size:.78rem;font-weight:600;letter-spacing:1.8px;color:#2c352e}
+.v-city{font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:2px;color:#637065;margin-top:2px}
+.note{font-style:italic;font-size:.75rem;color:#5b695d;margin-top:24px}
 .btns{display:flex;gap:6px;justify-content:center;margin-top:7px;opacity:0;pointer-events:none;transition:opacity .5s}
-.btn{padding:6px 14px;font-family:'Montserrat',sans-serif;font-size:.52rem;letter-spacing:1.2px;text-transform:uppercase;text-decoration:none;border-radius:2px}
-.btn-fill{background:#435447;color:#fcfaf5;border:1px solid #435447}
+.btn{padding:6px 14px;font-family:'Montserrat',sans-serif;font-size:.52rem;letter-spacing:1.2px;text-transform:uppercase;text-decoration:none;border-radius:2px;background:#435447;color:#fcfaf5;border:1px solid #435447}
 .env-front{position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:4px;overflow:hidden}
 .env-front::before{content:'';position:absolute;bottom:0;left:0;border-left:170px solid #495b4d;border-right:170px solid #445548;border-top:115px solid transparent;border-bottom:115px solid #4f6253}
 .env-flap{position:absolute;top:0;left:0;border-left:170px solid transparent;border-right:170px solid transparent;border-top:138px solid #3c4d40;transform-origin:top;transition:transform .8s cubic-bezier(.4,0,.2,1),z-index .2s;z-index:4;filter:drop-shadow(0 5px 8px rgba(0,0,0,.35))}
@@ -59,143 +59,42 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
 @keyframes outL{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:10}100%{transform:translate(-165px,110px) rotate(-1.5deg);height:445px;z-index:10;box-shadow:0 24px 50px rgba(20,28,22,.28)}}
 @keyframes outR{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:11}100%{transform:translate(165px,110px) rotate(1.5deg);height:445px;z-index:11;box-shadow:0 28px 55px rgba(20,28,22,.32)}}
 @media(max-width:699px){
-  body{justify-content:flex-start;padding-top:110px;padding-bottom:460px}
-  .env.open .s1{animation:mTop 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}
-  .env.open .s2{animation:mBot 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}
+  body{justify-content:flex-start;padding-top:160px;padding-bottom:460px}
+  .env{transform:scale(.95)}
+  .env.open .s1{animation:mTop 1.5s cubic-bezier(.22,1,.36,1) .4s forwards}
+  .env.open .s2{animation:mBot 1.5s cubic-bezier(.22,1,.36,1) .55s forwards}
+  .s2 .inner{padding-top:26px;gap:12px}
+  .note{margin-top:12px}
 }
-@keyframes mTop{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:10}100%{transform:translateY(-80px);height:340px;z-index:10}}
-@keyframes mBot{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:11}100%{transform:translateY(365px);height:435px;z-index:11}}
+@keyframes mTop{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-160px);height:210px;z-index:2}46%{z-index:10}100%{transform:translateY(-135px);height:320px;z-index:10;box-shadow:0 18px 40px rgba(20,28,22,.25)}}
+@keyframes mBot{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-160px);height:210px;z-index:2}46%{z-index:11}100%{transform:translateY(205px);height:415px;z-index:11;box-shadow:0 22px 45px rgba(20,28,22,.3)}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="ol1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#687a6a" stop-opacity=".72"/><stop offset="60%" stop-color="#8b9c8d" stop-opacity=".45"/><stop offset="100%" stop-color="#b7c4b8" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="ol2" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#58695a" stop-opacity=".65"/><stop offset="100%" stop-color="#9aa89b" stop-opacity=".25"/></linearGradient>
+    <g id="branch">
+      <g fill="none" stroke="#6d7e6f" stroke-linecap="round" stroke-opacity=".65"><path d="M180,2 C142,20 104,32 58,36" stroke-width="1"/><path d="M158,12 C152,48 152,85 162,126" stroke-width=".9"/><path d="M132,23 C112,48 98,68 88,92" stroke-width=".8"/><path d="M102,31 C84,18 66,12 46,12" stroke-width=".75"/></g>
+      <g fill="url(#ol1)"><path d="M168,6 C155,-1 143,2 138,10 C149,13 160,11 168,6 Z"/><path d="M142,15 C128,8 115,11 110,20 C121,23 133,21 142,15 Z"/><path d="M114,25 C100,19 87,22 82,31 C93,33 105,31 114,25 Z"/><path d="M86,32 C73,27 62,30 58,36 C68,38 78,36 86,32 Z"/><path d="M156,34 C166,46 169,59 164,70 C156,60 153,47 156,34 Z"/><path d="M154,66 C164,78 167,92 162,104 C154,93 151,79 154,66 Z"/><path d="M158,98 C166,109 169,121 164,131 C157,121 155,109 158,98 Z"/></g>
+      <g fill="url(#ol2)"><path d="M134,19 C127,32 119,42 108,48 C107,37 116,25 134,19 Z"/><path d="M106,28 C99,41 91,51 80,57 C79,46 88,34 106,28 Z"/><path d="M152,44 C141,53 133,64 131,76 C141,70 148,58 152,44 Z"/><path d="M152,76 C141,85 134,96 133,108 C142,102 149,90 152,76 Z"/><path d="M114,48 C103,56 96,67 94,79 C103,73 110,61 114,48 Z"/><path d="M84,21 C72,12 59,10 47,14 C58,21 71,23 84,21 Z"/></g>
+      <g fill="#566658" opacity=".7"><circle cx="96" cy="36" r="2.2"/><circle cx="88" cy="41" r="1.9"/><circle cx="91" cy="49" r="1.8"/><circle cx="141" cy="54" r="2.2"/><circle cx="134" cy="61" r="1.9"/><circle cx="143" cy="65" r="1.7"/></g>
+    </g>
+  </defs>
+</svg>
 <div class="env" id="env" onclick="this.classList.add('open')">
   <div class="env-back"><div class="env-liner"></div></div>
   <div class="sheet s1" onclick="event.stopPropagation()">
+    <svg class="olive tr" viewBox="0 0 180 180"><use href="#branch"/></svg>
+    <svg class="olive bl" viewBox="0 0 180 180"><use href="#branch"/></svg>
     <div class="inner">
       <div><div class="p1-title script">Kedves Családunk<br>és Barátaink!</div><div class="p1-div"></div></div>
       <div class="p1-text">Eljött végre a pillanat, amikor úgy döntöttünk, összekötjük az életünket.<span class="p1-bold">Összeházasodunk!</span>Szeretnénk, ha velünk ünnepelnétek életünk egyik legszebb napját, ezért már most szeretnénk megosztani veletek a nagy nap dátumát.</div>
     </div>
   </div>
   <div class="sheet s2" onclick="event.stopPropagation()">
+    <svg class="olive tr" viewBox="0 0 180 180"><use href="#branch"/></svg>
+    <svg class="olive bl" viewBox="0 0 180 180"><use href="#branch"/></svg>
     <div class="inner">
-      <div><div class="mono">G&amp;R</div><div class="sub">Save the Date</div></div>
-      <div class="names"><div class="n script">Biszak Gabriella</div><div class="amp">&amp;</div><div class="n script">Gubicza Richárd</div></div>
-      <div class="d-row">
-        <div class="d-side">Vasárnap</div>
-        <div><span class="d-m">Október</span><span class="d-d">10</span><span class="d-y">2027</span></div>
-        <div class="d-side">Jegyezd fel</div>
-      </div>
-      <div>
-        <div class="v-name">HILLTOP BORBIRTOK</div>
-        <div class="v-city">NESZMÉLY</div>
-        <div class="note">A hivatalos meghívó hamarosan érkezik!</div>
-        <div class="btns">
-          <a class="btn btn-fill" target="_blank" rel="noopener noreferrer" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Gabriella+%26+Rich%C3%A1rd+Esk%C3%BCv%C5%91je&dates=20271010/20271011&details=Szeretettel+v%C3%A1runk+titeket+a+nagy+napunkon!+A+hivatalos+megh%C3%ADv%C3%B3+hamarosan+%C3%A9rkezik.&location=Hilltop+Borbirtok%2C+Neszm%C3%A9ly">+ Naptárba</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="env-front"></div>
-  <div class="env-flap"></div>
-  <div class="seal">
-    <svg viewBox="0 0 100 100">
-      <defs>
-        <radialGradient id="rg" cx="32%" cy="28%" r="72%"><stop offset="0%" stop-color="#fae18c"/><stop offset="50%" stop-color="#c89322"/><stop offset="100%" stop-color="#7d5208"/></radialGradient>
-        <radialGradient id="pg" cx="65%" cy="70%" r="75%"><stop offset="0%" stop-color="#dfb040"/><stop offset="100%" stop-color="#9e6d12"/></radialGradient>
-      </defs>
-      <path d="M50,3 C65,2 78,8 87,18 C95,27 98,40 97,53 C96,66 89,78 78,86 C68,94 55,98 42,96 C29,94 17,87 10,77 C3,66 2,52 5,39 C8,26 16,14 27,8 C35,4 42,3 50,3 Z" fill="url(#rg)"/>
-      <circle cx="50" cy="50" r="35" fill="url(#pg)" stroke="#704806" stroke-width="1.5"/>
-      <circle cx="50" cy="50" r="33.5" fill="none" stroke="#fce69c" stroke-width="1" opacity=".65"/>
-    </svg>
-  </div>
-</div>
-<div class="hint">Érintsd meg a viaszpecsétet</div>
-<script>
-const fineBranch = `<svg viewBox="0 0 180 180" style="width:100%;height:100%;overflow:visible">
-  <defs>
-    <linearGradient id="ol1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#687a6a" stop-opacity="0.72"/>
-      <stop offset="60%" stop-color="#8b9c8d" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#b7c4b8" stop-opacity="0.2"/>
-    </linearGradient>
-    <linearGradient id="ol2" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#58695a" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#9aa89b" stop-opacity="0.25"/>
-    </linearGradient>
-  </defs>
-  <g fill="none" stroke="#6d7e6f" stroke-linecap="round" stroke-opacity="0.65">
-    <path d="M180,2 C142,20 104,32 58,36" stroke-width="1"/>
-    <path d="M158,12 C152,48 152,85 162,126" stroke-width="0.9"/>
-    <path d="M132,23 C112,48 98,68 88,92" stroke-width="0.8"/>
-    <path d="M102,31 C84,18 66,12 46,12" stroke-width="0.75"/>
-  </g>
-  <g fill="url(#ol1)">
-    <path d="M168,6 C155,-1 143,2 138,10 C149,13 160,11 168,6 Z"/>
-    <path d="M142,15 C128,8 115,11 110,20 C121,23 133,21 142,15 Z"/>
-    <path d="M114,25 C100,19 87,22 82,31 C93,33 105,31 114,25 Z"/>
-    <path d="M86,32 C73,27 62,30 58,36 C68,38 78,36 86,32 Z"/>
-    <path d="M156,34 C166,46 169,59 164,70 C156,60 153,47 156,34 Z"/>
-    <path d="M154,66 C164,78 167,92 162,104 C154,93 151,79 154,66 Z"/>
-    <path d="M158,98 C166,109 169,121 164,131 C157,121 155,109 158,98 Z"/>
-  </g>
-  <g fill="url(#ol2)">
-    <path d="M134,19 C127,32 119,42 108,48 C107,37 116,25 134,19 Z"/>
-    <path d="M106,28 C99,41 91,51 80,57 C79,46 88,34 106,28 Z"/>
-    <path d="M152,44 C141,53 133,64 131,76 C141,70 148,58 152,44 Z"/>
-    <path d="M152,76 C141,85 134,96 133,108 C142,102 149,90 152,76 Z"/>
-    <path d="M114,48 C103,56 96,67 94,79 C103,73 110,61 114,48 Z"/>
-    <path d="M84,21 C72,12 59,10 47,14 C58,21 71,23 84,21 Z"/>
-  </g>
-  <g fill="#566658" opacity="0.7">
-    <circle cx="96" cy="36" r="2.2"/><circle cx="88" cy="41" r="1.9"/><circle cx="91" cy="49" r="1.8"/>
-    <circle cx="141" cy="54" r="2.2"/><circle cx="134" cy="61" r="1.9"/><circle cx="143" cy="65" r="1.7"/>
-  </g>
-</svg>`;
-
-document.querySelectorAll('.sheet').forEach(s => {
-  s.style.backgroundColor = '#faf7f0';
-  s.insertAdjacentHTML('afterbegin', `
-    <div class="olive tr" style="width:190px;height:190px;top:-2px;right:-2px">${fineBranch}</div>
-    <div class="olive bl" style="width:190px;height:190px;bottom:-2px;left:-2px;transform:rotate(180deg)">${fineBranch}</div>
-  `);
-});
-
-const p1Bold = document.querySelector('.p1-bold');
-if (p1Bold) {
-  p1Bold.style.cssText = 'font-family:"Cinzel",serif;font-style:normal;font-weight:700;font-size:0.84rem;letter-spacing:3px;text-transform:uppercase;color:#3d4d40;margin:12px 0;display:block';
-}
-
-const s2 = document.querySelector('.s2 .inner');
-if (s2) {
-  s2.style.justifyContent = 'flex-start';
-  s2.style.gap = '17px';
-  s2.style.paddingTop = '44px';
-  s2.children[0].outerHTML = `
-    <div>
-      <div class="sub" style="font-size:0.82rem;letter-spacing:3.5px;color:#4a594c;font-weight:600">Save the Date</div>
-      <div style="width:40px;height:1px;background:#9aa69c;margin:7px auto 0"></div>
-    </div>
-  `;
-  const amp = s2.querySelector('.amp');
-  if (amp) amp.style.margin = '4px 0';
-  const dRow = s2.querySelector('.d-row');
-  if (dRow) {
-    dRow.style.gap = '12px';
-    dRow.querySelectorAll('.d-side').forEach(el => { el.style.fontSize = '0.58rem'; el.style.padding = '4px 7px'; });
-    dRow.querySelector('.d-m').style.fontSize = '0.62rem';
-    dRow.querySelector('.d-d').style.fontSize = '2.35rem';
-    dRow.querySelector('.d-y').style.fontSize = '0.66rem';
-  }
-  const bottom = s2.children[3];
-  if (bottom) {
-    bottom.querySelector('.v-name').style.fontSize = '0.78rem';
-    bottom.querySelector('.v-city').style.cssText = 'margin-top:2px;font-size:0.56rem';
-    const note = bottom.querySelector('.note');
-    if (note) {
-      note.style.cssText = 'margin-top:24px;font-style:italic;font-size:0.75rem;color:#5b695d';
-    }
-  }
-}
-</script>
-</body>
-</html>
+      <div><div class="sub">Save the Date</div><div class="sub-div"></div></div>
