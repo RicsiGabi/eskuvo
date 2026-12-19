@@ -2,13 +2,15 @@
 <html lang="hu">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gabriella & Richárd – Save the Date</title>
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden;perspective:1500px;padding:20px}
-.hint{margin-top:26px;font-family:'Montserrat',sans-serif;font-size:.74rem;letter-spacing:2.5px;text-transform:uppercase;color:#3d4d40;animation:pulse 2s infinite;transition:opacity .4s;text-align:center;position:relative;z-index:0}
+.hint{margin-top:26px;font-family:'Montserrat',sans-serif;font-size:.74rem;letter-spacing:2.5px;text-transform:uppercase;color:#3d4d40;animation:pulse 2s infinite;transition:opacity .4s}
 @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
 .env{position:relative;width:340px;height:230px;cursor:pointer;transition:transform .4s}
 .env:hover:not(.open){transform:translateY(-5px)}
@@ -22,14 +24,12 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
 .olive{position:absolute;width:190px;height:190px;pointer-events:none;z-index:1;opacity:.88}
 .tr{top:-2px;right:-2px}
 .bl{bottom:-2px;left:-2px;transform:rotate(180deg)}
-
 .script{font-family:'Alex Brush','Edwardian Script ITC','Snell Roundhand','Times New Roman',cursive;font-weight:400}
 .p1-title{font-size:1.95rem;color:#232b25;line-height:1.15}
 .p1-div{width:45px;height:1px;background:#9aa69c;margin:8px auto 0}
 .p1-text{font-style:italic;font-size:1.02rem;line-height:1.55;color:#3d493f;padding:0 10px}
 .p1-bold{font-family:'Cinzel',serif;font-style:normal;font-weight:700;font-size:.84rem;letter-spacing:3px;text-transform:uppercase;color:#3d4d40;margin:12px 0;display:block}
 .sub{font-family:'Cinzel',serif;font-size:.82rem;letter-spacing:3.5px;color:#4a594c;font-weight:600;text-transform:uppercase}
-.sub-div{width:40px;height:1px;background:#9aa69c;margin:7px auto 0}
 .names .n{font-size:1.85rem;line-height:1.15;color:#232b25}
 .names .amp{font-style:italic;font-size:1rem;color:#6c7b6e;line-height:.85;margin:4px 0}
 .d-row{display:flex;align-items:center;justify-content:center;gap:12px;color:#364038}
@@ -46,43 +46,21 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
 .env-front::before{content:'';position:absolute;bottom:0;left:0;border-left:170px solid #495b4d;border-right:170px solid #445548;border-top:115px solid transparent;border-bottom:115px solid #4f6253}
 .env-flap{position:absolute;top:0;left:0;border-left:170px solid transparent;border-right:170px solid transparent;border-top:138px solid #3c4d40;transform-origin:top;transition:transform .8s cubic-bezier(.4,0,.2,1),z-index .2s;z-index:4;filter:drop-shadow(0 5px 8px rgba(0,0,0,.35))}
 .seal{position:absolute;top:98px;left:50%;transform:translateX(-50%);width:68px;height:68px;z-index:5;transition:opacity .4s,transform .4s;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
-
 .env.open{cursor:default}
 .env.open .seal{opacity:0;transform:translateX(-50%) scale(.7);pointer-events:none}
 .env.open .env-flap{transform:rotateX(180deg);z-index:1}
 .env.open .btns{opacity:1;pointer-events:auto;transition-delay:1.6s}
 .env.open ~ .hint{opacity:0;visibility:hidden}
-@media(min-width:700px){
-  .env.open .s1{animation:outL 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}
-  .env.open .s2{animation:outR 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}
-}
+@media(min-width:700px){.env.open .s1{animation:outL 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}.env.open .s2{animation:outR 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}}
 @keyframes outL{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:10}100%{transform:translate(-165px,110px) rotate(-1.5deg);height:445px;z-index:10;box-shadow:0 24px 50px rgba(20,28,22,.28)}}
 @keyframes outR{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:11}100%{transform:translate(165px,110px) rotate(1.5deg);height:445px;z-index:11;box-shadow:0 28px 55px rgba(20,28,22,.32)}}
-@media(max-width:699px){
-  body{justify-content:flex-start;padding-top:110px;padding-bottom:460px}
-  .env.open .s1{animation:mTop 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}
-  .env.open .s2{animation:mBot 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}
-}
+@media(max-width:699px){body{justify-content:flex-start;padding-top:110px;padding-bottom:460px}.env.open .s1{animation:mTop 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}.env.open .s2{animation:mBot 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}}
 @keyframes mTop{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:10}100%{transform:translateY(-80px);height:340px;z-index:10}}
 @keyframes mBot{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:11}100%{transform:translateY(365px);height:435px;z-index:11}}
-
-0,28,22,.3)}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute">
-  <defs>
-    <linearGradient id="ol1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#687a6a" stop-opacity=".72"/><stop offset="60%" stop-color="#8b9c8d" stop-opacity=".45"/><stop offset="100%" stop-color="#b7c4b8" stop-opacity=".2"/></linearGradient>
-    <linearGradient id="ol2" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#58695a" stop-opacity=".65"/><stop offset="100%" stop-color="#9aa89b" stop-opacity=".25"/></linearGradient>
-    <g id="branch">
-      <g fill="none" stroke="#6d7e6f" stroke-linecap="round" stroke-opacity=".65"><path d="M180,2 C142,20 104,32 58,36" stroke-width="1"/><path d="M158,12 C152,48 152,85 162,126" stroke-width=".9"/><path d="M132,23 C112,48 98,68 88,92" stroke-width=".8"/><path d="M102,31 C84,18 66,12 46,12" stroke-width=".75"/></g>
-      <g fill="url(#ol1)"><path d="M168,6 C155,-1 143,2 138,10 C149,13 160,11 168,6 Z"/><path d="M142,15 C128,8 115,11 110,20 C121,23 133,21 142,15 Z"/><path d="M114,25 C100,19 87,22 82,31 C93,33 105,31 114,25 Z"/><path d="M86,32 C73,27 62,30 58,36 C68,38 78,36 86,32 Z"/><path d="M156,34 C166,46 169,59 164,70 C156,60 153,47 156,34 Z"/><path d="M154,66 C164,78 167,92 162,104 C154,93 151,79 154,66 Z"/><path d="M158,98 C166,109 169,121 164,131 C157,121 155,109 158,98 Z"/></g>
-      <g fill="url(#ol2)"><path d="M134,19 C127,32 119,42 108,48 C107,37 116,25 134,19 Z"/><path d="M106,28 C99,41 91,51 80,57 C79,46 88,34 106,28 Z"/><path d="M152,44 C141,53 133,64 131,76 C141,70 148,58 152,44 Z"/><path d="M152,76 C141,85 134,96 133,108 C142,102 149,90 152,76 Z"/><path d="M114,48 C103,56 96,67 94,79 C103,73 110,61 114,48 Z"/><path d="M84,21 C72,12 59,10 47,14 C58,21 71,23 84,21 Z"/></g>
-      <g fill="#566658" opacity=".7"><circle cx="96" cy="36" r="2.2"/><circle cx="88" cy="41" r="1.9"/><circle cx="91" cy="49" r="1.8"/><circle cx="141" cy="54" r="2.2"/><circle cx="134" cy="61" r="1.9"/><circle cx="143" cy="65" r="1.7"/></g>
-    </g>
-  </defs>
-</svg>
-
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="ol1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#687a6a" stop-opacity=".72"/><stop offset="60%" stop-color="#8b9c8d" stop-opacity=".45"/><stop offset="100%" stop-color="#b7c4b8" stop-opacity=".2"/></linearGradient><linearGradient id="ol2" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#58695a" stop-opacity=".65"/><stop offset="100%" stop-color="#9aa89b" stop-opacity=".25"/></linearGradient><g id="branch"><g fill="none" stroke="#6d7e6f" stroke-linecap="round" stroke-opacity=".65"><path d="M180,2 C142,20 104,32 58,36" stroke-width="1"/><path d="M158,12 C152,48 152,85 162,126" stroke-width=".9"/><path d="M132,23 C112,48 98,68 88,92" stroke-width=".8"/><path d="M102,31 C84,18 66,12 46,12" stroke-width=".75"/></g><g fill="url(#ol1)"><path d="M168,6 C155,-1 143,2 138,10 C149,13 160,11 168,6 Z"/><path d="M142,15 C128,8 115,11 110,20 C121,23 133,21 142,15 Z"/><path d="M114,25 C100,19 87,22 82,31 C93,33 105,31 114,25 Z"/><path d="M86,32 C73,27 62,30 58,36 C68,38 78,36 86,32 Z"/><path d="M156,34 C166,46 169,59 164,70 C156,60 153,47 156,34 Z"/><path d="M154,66 C164,78 167,92 162,104 C154,93 151,79 154,66 Z"/><path d="M158,98 C166,109 169,121 164,131 C157,121 155,109 158,98 Z"/></g><g fill="url(#ol2)"><path d="M134,19 C127,32 119,42 108,48 C107,37 116,25 134,19 Z"/><path d="M106,28 C99,41 91,51 80,57 C79,46 88,34 106,28 Z"/><path d="M152,44 C141,53 133,64 131,76 C141,70 148,58 152,44 Z"/><path d="M152,76 C141,85 134,96 133,108 C142,102 149,90 152,76 Z"/><path d="M114,48 C103,56 96,67 94,79 C103,73 110,61 114,48 Z"/><path d="M84,21 C72,12 59,10 47,14 C58,21 71,23 84,21 Z"/></g><g fill="#566658" opacity=".7"><circle cx="96" cy="36" r="2.2"/><circle cx="88" cy="41" r="1.9"/><circle cx="91" cy="49" r="1.8"/><circle cx="141" cy="54" r="2.2"/><circle cx="134" cy="61" r="1.9"/><circle cx="143" cy="65" r="1.7"/></g></g></defs></svg>
 <div class="env" id="env" onclick="this.classList.add('open')">
   <div class="env-back"><div class="env-liner"></div></div>
   <div class="sheet s1" onclick="event.stopPropagation()">
@@ -97,7 +75,7 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
     <svg class="olive tr" viewBox="0 0 180 180"><use href="#branch"/></svg>
     <svg class="olive bl" viewBox="0 0 180 180"><use href="#branch"/></svg>
     <div class="inner">
-      <div><div class="sub">Save the Date</div><div class="sub-div"></div></div>
+      <div><div class="sub">Save the Date</div><div style="width:40px;height:1px;background:#9aa69c;margin:7px auto 0"></div></div>
       <div class="names"><div class="n script">Biszak Gabriella</div><div class="amp">&amp;</div><div class="n script">Gubicza Richárd</div></div>
       <div class="d-row">
         <div class="d-side">Vasárnap</div>
@@ -117,18 +95,9 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
   <div class="env-front"></div>
   <div class="env-flap"></div>
   <div class="seal">
-    <svg viewBox="0 0 100 100">
-      <defs>
-        <radialGradient id="rg" cx="32%" cy="28%" r="72%"><stop offset="0%" stop-color="#fae18c"/><stop offset="50%" stop-color="#c89322"/><stop offset="100%" stop-color="#7d5208"/></radialGradient>
-        <radialGradient id="pg" cx="65%" cy="70%" r="75%"><stop offset="0%" stop-color="#dfb040"/><stop offset="100%" stop-color="#9e6d12"/></radialGradient>
-      </defs>
-      <path d="M50,3 C65,2 78,8 87,18 C95,27 98,40 97,53 C96,66 89,78 78,86 C68,94 55,98 42,96 C29,94 17,87 10,77 C3,66 2,52 5,39 C8,26 16,14 27,8 C35,4 42,3 50,3 Z" fill="url(#rg)"/>
-      <circle cx="50" cy="50" r="35" fill="url(#pg)" stroke="#704806" stroke-width="1.5"/>
-      <circle cx="50" cy="50" r="33.5" fill="none" stroke="#fce69c" stroke-width="1" opacity=".65"/>
-    </svg>
+    <svg viewBox="0 0 100 100"><defs><radialGradient id="rg" cx="32%" cy="28%" r="72%"><stop offset="0%" stop-color="#fae18c"/><stop offset="50%" stop-color="#c89322"/><stop offset="100%" stop-color="#7d5208"/></radialGradient><radialGradient id="pg" cx="65%" cy="70%" r="75%"><stop offset="0%" stop-color="#dfb040"/><stop offset="100%" stop-color="#9e6d12"/></radialGradient></defs><path d="M50,3 C65,2 78,8 87,18 C95,27 98,40 97,53 C96,66 89,78 78,86 C68,94 55,98 42,96 C29,94 17,87 10,77 C3,66 2,52 5,39 C8,26 16,14 27,8 C35,4 42,3 50,3 Z" fill="url(#rg)"/><circle cx="50" cy="50" r="35" fill="url(#pg)" stroke="#704806" stroke-width="1.5"/><circle cx="50" cy="50" r="33.5" fill="none" stroke="#fce69c" stroke-width="1" opacity=".65"/></svg>
   </div>
 </div>
 <div class="hint">Érintsd meg a viaszpecsétet</div>
 </body>
 </html>
-
