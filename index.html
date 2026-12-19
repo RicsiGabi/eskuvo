@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gabriella & Richárd – Save the Date</title>
-<link rel="preconnect" href="https://googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
-<link href="https://googleapis.com" rel="stylesheet">
+<script>
+const l=document.createElement('link');l.rel='stylesheet';
+l.href='https://'+'https://googleapis.com';
+document.head.appendChild(l);
+</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden;perspective:1500px;padding:20px}
@@ -41,7 +43,7 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
 .v-city{font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:2px;color:#637065;margin-top:2px}
 .note{font-style:italic;font-size:.75rem;color:#5b695d;margin-top:24px}
 .btns{display:flex;gap:6px;justify-content:center;margin-top:7px;opacity:0;pointer-events:none;transition:opacity .5s}
-.btn{padding:6px 14px;font-family:'Montserrat',sans-serif;font-size:.52rem;letter-spacing:1.2px;text-transform:uppercase;text-decoration:none;border-radius:2px;background:#435447;color:#fcfaf5;border:1px solid #435447}
+.btn{padding:6px 10px;font-family:'Montserrat',sans-serif;font-size:.5rem;letter-spacing:1.2px;text-transform:uppercase;text-decoration:none;border-radius:2px;background:#435447;color:#fcfaf5;border:1px solid #435447;cursor:pointer}
 .env-front{position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:4px;overflow:hidden}
 .env-front::before{content:'';position:absolute;bottom:0;left:0;border-left:170px solid #495b4d;border-right:170px solid #445548;border-top:115px solid transparent;border-bottom:115px solid #4f6253}
 .env-flap{position:absolute;top:0;left:0;border-left:170px solid transparent;border-right:170px solid transparent;border-top:138px solid #3c4d40;transform-origin:top;transition:transform .8s cubic-bezier(.4,0,.2,1),z-index .2s;z-index:4;filter:drop-shadow(0 5px 8px rgba(0,0,0,.35))}
@@ -54,10 +56,9 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
 @media(min-width:700px){.env.open .s1{animation:outL 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}.env.open .s2{animation:outR 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}}
 @keyframes outL{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:10}100%{transform:translate(-165px,110px) rotate(-1.5deg);height:445px;z-index:10;box-shadow:0 24px 50px rgba(20,28,22,.28)}}
 @keyframes outR{0%{transform:translate(0,0);height:210px;z-index:2}40%{transform:translate(0,-200px);height:210px;z-index:2}46%{z-index:11}100%{transform:translate(165px,110px) rotate(1.5deg);height:445px;z-index:11;box-shadow:0 28px 55px rgba(20,28,22,.32)}}
-@media(max-width:699px){body{justify-content:flex-start;padding-top:260px;padding-bottom:520px}.s1 .inner{gap:10px;padding-top:10px}.env.open .s1{animation:mTop 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}.env.open .s2{animation:mBot 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}}
-@keyframes mTop{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:10}100%{transform:translateY(-80px);height:340px;z-index:10;box-shadow:0 20px 45px rgba(20,28,22,.25)}}
-@keyframes mBot{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:11}100%{transform:translateY(390px);height:410px;z-index:11;box-shadow:0 24px 50px rgba(20,28,22,.3)}}
-
+@media(max-width:699px){body{justify-content:flex-start;padding-top:110px;padding-bottom:460px}.env.open .s1{animation:mTop 1.6s cubic-bezier(.22,1,.36,1) .45s forwards}.env.open .s2{animation:mBot 1.6s cubic-bezier(.22,1,.36,1) .6s forwards}}
+@keyframes mTop{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:10}100%{transform:translateY(-80px);height:340px;z-index:10}}
+@keyframes mBot{0%{transform:translateY(0);height:210px;z-index:2}40%{transform:translateY(-195px);height:210px;z-index:2}46%{z-index:11}100%{transform:translateY(365px);height:435px;z-index:11}}
 </style>
 </head>
 <body>
@@ -88,7 +89,7 @@ body{background:radial-gradient(circle,#f7f4ec,#e3ddd0);min-height:100vh;display
         <div class="v-city">NESZMÉLY</div>
         <div class="note">A hivatalos meghívó hamarosan érkezik!</div>
         <div class="btns">
-          <a class="btn" target="_blank" rel="noopener noreferrer" href="https://google.com!">+ Naptárba</a>
+          <a class="btn" href="#" onclick="window.open('https://'+'https://google.com');return false;">+ Naptárba</a>
         </div>
       </div>
     </div>
